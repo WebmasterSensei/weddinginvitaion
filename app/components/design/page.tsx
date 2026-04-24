@@ -3,6 +3,7 @@
 import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import StackGallery from "./ImageSet";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -302,6 +303,7 @@ export default function Design() {
         {/* ── HERO ── */}
         <section id="story" className="hero">
           {/* Monogram */}
+
           <div style={{ position: "relative", width: "clamp(52px,11vw,76px)", height: "clamp(52px,11vw,76px)", marginBottom: "1.4rem" }}>
             <svg viewBox="0 0 80 80" style={{ width: "100%", height: "100%", opacity: 0.55 }}>
               <circle cx="40" cy="40" r="38" fill="none" stroke="#c9a96e" strokeWidth="0.8" />
@@ -314,6 +316,7 @@ export default function Design() {
               <span className="cor" style={{ fontStyle:"italic",color:"var(--gold)",fontSize:"clamp(.75rem,2.2vw,1rem)" }}>E &amp; R</span>
             </div>
           </div>
+         
 
           <p ref={heroTagRef} className="cin" style={{ fontSize:"clamp(.58rem,1.6vw,.74rem)",letterSpacing:".35em",textTransform:"uppercase",color:"var(--muted)",marginBottom:"1.2rem" }}>
             Together with their families
@@ -333,6 +336,10 @@ export default function Design() {
               at the celebration of their marriage
             </p>
           </div>
+          
+          <div>
+          <StackGallery/>
+          </div>
 
           <div ref={dividerRef} className="gdiv" style={{ width:"clamp(70px,22vw,160px)",margin:"1.5rem 0" }} />
 
@@ -344,6 +351,7 @@ export default function Design() {
               Four o'clock in the afternoon · Florence, Italy
             </p>
           </div>
+
 
           <div ref={scrollHintRef} style={{ position:"absolute",bottom:"clamp(1.2rem,3.5vw,2.2rem)",display:"flex",flexDirection:"column",alignItems:"center",gap:6 }}>
             <span className="cin sp" style={{ fontSize:".52rem",letterSpacing:".3em",textTransform:"uppercase",color:"var(--muted)" }}>Scroll</span>
